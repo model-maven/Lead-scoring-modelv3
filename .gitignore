@@ -1,0 +1,22 @@
+# Real lead data contains PII — never commit it
+data/
+*.real.csv
+leads_production*.csv
+
+# Secrets
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
